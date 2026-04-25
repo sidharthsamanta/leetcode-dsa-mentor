@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>LeetCode DSA Mentor</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup-shell">
+      <header class="popup-header">
+        <h1>LeetCode DSA Mentor</h1>
+        <p id="pageStatus" class="status">Checking active tab...</p>
+      </header>
+
+      <section class="problem-card" aria-live="polite">
+        <div class="field">
+          <span class="label">Problem</span>
+          <span id="problemTitle" class="value muted">Not detected yet</span>
+        </div>
+        <div class="field">
+          <span class="label">Difficulty</span>
+          <span id="problemDifficulty" class="value muted">Unknown</span>
+        </div>
+      </section>
+
+      <section class="actions">
+        <button id="copyOpenButton" class="primary-button" type="button" disabled>
+          Copy Prompt &amp; Open ChatGPT
+        </button>
+        <button id="copyOnlyButton" class="secondary-button" type="button" disabled>
+          Copy Prompt Only
+        </button>
+      </section>
+
+      <p id="successMessage" class="message success" role="status" hidden></p>
+      <p id="errorMessage" class="message error" role="alert" hidden></p>
+
+      <section id="manualCopyArea" class="manual-copy" hidden>
+        <label for="promptText">Clipboard access failed. Copy the prompt manually:</label>
+        <textarea id="promptText" rows="8" readonly></textarea>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

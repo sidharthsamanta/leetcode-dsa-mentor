@@ -1,0 +1,155 @@
+:root {
+  color-scheme: light;
+  --bg: #f7f8fb;
+  --panel: #ffffff;
+  --text: #172033;
+  --muted: #687386;
+  --border: #d9dee8;
+  --primary: #0f6bff;
+  --primary-dark: #0b55cc;
+  --success-bg: #e9f8ef;
+  --success-text: #17633a;
+  --error-bg: #fff0f0;
+  --error-text: #a82424;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 310px;
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+}
+
+.popup-shell {
+  padding: 14px;
+}
+
+.popup-header h1 {
+  margin: 0 0 6px;
+  font-size: 18px;
+  line-height: 1.25;
+}
+
+.status {
+  margin: 0 0 12px;
+  color: var(--muted);
+  line-height: 1.35;
+}
+
+.problem-card {
+  display: grid;
+  gap: 10px;
+  margin-bottom: 14px;
+  padding: 12px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.field {
+  display: grid;
+  gap: 3px;
+}
+
+.label {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.value {
+  overflow-wrap: anywhere;
+  line-height: 1.35;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+.actions {
+  display: grid;
+  gap: 8px;
+}
+
+button {
+  width: 100%;
+  min-height: 38px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.primary-button {
+  background: var(--primary);
+  color: #ffffff;
+}
+
+.primary-button:not(:disabled):hover {
+  background: var(--primary-dark);
+}
+
+.secondary-button {
+  background: #ffffff;
+  color: var(--text);
+  border-color: var(--border);
+}
+
+.secondary-button:not(:disabled):hover {
+  border-color: var(--primary);
+}
+
+.message {
+  margin: 12px 0 0;
+  padding: 10px;
+  border-radius: 8px;
+  line-height: 1.35;
+}
+
+.success {
+  background: var(--success-bg);
+  color: var(--success-text);
+}
+
+.error {
+  background: var(--error-bg);
+  color: var(--error-text);
+}
+
+.manual-copy {
+  display: grid;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.manual-copy[hidden] {
+  display: none;
+}
+
+.manual-copy label {
+  color: var(--muted);
+  line-height: 1.35;
+}
+
+textarea {
+  width: 100%;
+  resize: vertical;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px;
+  color: var(--text);
+  font: 12px/1.4 Arial, Helvetica, sans-serif;
+}

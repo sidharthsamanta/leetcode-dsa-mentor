@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "LeetCode DSA Mentor",
+  "version": "1.0.0",
+  "description": "Copies a guided DSA mentor prompt for the current LeetCode problem and opens ChatGPT.",
+  "permissions": ["activeTab", "tabs", "clipboardWrite"],
+  "host_permissions": ["https://leetcode.com/problems/*"],
+  "action": {
+    "default_title": "LeetCode DSA Mentor",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://leetcode.com/problems/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
